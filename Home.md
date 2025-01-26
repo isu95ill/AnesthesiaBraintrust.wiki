@@ -4,4 +4,9 @@
 
 The wiki is divided into sections related to topics in veterinary anesthesia and pain management. Please feel free to contribute text to update, expand, or correct any deficiencies in the content.
 
+## How to contribute
+ You may contribute to the content of the wiki by drafting changes and then saving them to a text file for upload. 
+
+
+
 
